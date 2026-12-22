@@ -1,0 +1,27 @@
+CODEALPHA - SECURE CODING REVIEW
+
+1. Project Title:
+   Secure Coding Review
+
+2. Objective:
+   To understand secure coding principles and
+   improve application reliability.
+
+3. Selected Application:
+   Student Management System
+
+4. Programming Language:
+   Python
+
+5. Review Method:
+   Manual code inspection
+
+6. Review Findings:
+   Pending review.
+
+7. Recommendations:
+   To be documented after the review.
+
+8. Conclusion:
+   Secure coding practices are important for
+   developing reliable applications.
