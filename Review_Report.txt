@@ -1,42 +1,5 @@
 
 
-1. Project Title:
-   Secure Coding Review
-
-2. Objective:
-   To understand secure coding principles and improve application reliability.
-
-3. Selected Application:
-   Student Management System
-
-4. Programming Language:
-   Python
-
-5. Framework:
-   Flask
-
-6. Database:
-   SQLite
-
-7. Review Method:
-   Manual code inspection (planned).
-
-8. Application Features:
-   - Add student details
-   - View student records
-   - Edit student details
-   - Delete student records
-
-9. Review Findings:
-   Pending review.
-
-10. Recommendations:
-    Pending review.
-
-11. Conclusion:
-    Secure coding practices are important for developing reliable and safe applications.
-    # CODEALPHA - SECURE CODING REVIEW
-
 ## 1. Project Title
 Secure Coding Review
 
