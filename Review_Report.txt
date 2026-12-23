@@ -1,4 +1,4 @@
-
+# CODEALPHA - SECURE CODING REVIEW
 
 ## 1. Project Title
 Secure Coding Review
@@ -35,6 +35,3 @@ Recommendations will be added after completing the code review.
 
 ## 11. Conclusion
 This project demonstrates a basic Student Management System and provides an opportunity to understand secure coding principles and application reliability.
-
-
- 
